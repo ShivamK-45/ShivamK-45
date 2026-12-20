@@ -55,62 +55,12 @@ Currently exploring LLMs, backend architecture and cloud technologies while stre
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ---
 
-## 🚀 Featured Projects
-
-### PrepAI — AI-Powered Job Preparation Platform
-
-A full-stack Generative AI platform designed to help candidates prepare for job interviews through personalized learning and intelligent feedback.
-
-**Key Features:**
-- AI-powered resume analysis and skill-gap identification.
-- Personalized learning roadmaps.
-- Interactive voice-based mock interviews.
-- Automated interview performance evaluation.
-- Detailed performance reports.
-
-**Tech Stack:** React, Node.js, Express.js, MongoDB, Gemini API
-
-[Source Code](https://github.com/ShivamK-45/PrepAi) |
-[Live Demo](https://prep-ai-phi-three.vercel.app)
-
-### APIScope — API Monitoring System
-
-An API monitoring and observability project focused on monitoring API requests and understanding application performance.
-
-**Tech Stack:** JavaScript
-
-[Source Code](https://github.com/ShivamK-45/APIScope)
-
-### Airbnb-Inspired Accommodation Platform
-
-A full-stack web application inspired by Airbnb, built using MVC architecture.
-
-[Source Code](https://github.com/ShivamK-45/Air-Bnb-Project)
-
----
-
 ## GitHub Statistics
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=ShivamK-45&show_icons=true&hide_rank=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamK-45&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
 </p>
-
-
-
----
-
-
-## 🏅 Certifications
-
-- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
-
----
-
-## Current Focus
-
-- LLM integration and application development
-- Backend architecture and system design
 
 ---
 
